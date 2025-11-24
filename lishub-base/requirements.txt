@@ -34,7 +34,7 @@ nipraxis
 pytest
 gensim==4.3.2
 numba==0.60.0
-notebook
+notebook<7
 nbclassic
 otter-grader==5.7.1
 pygame
