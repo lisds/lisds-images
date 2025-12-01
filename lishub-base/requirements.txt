@@ -61,5 +61,5 @@ jupyter-tree-download==1.0.1
 git+https://github.com/pxr687/jupyprint.git
 jupyter-resource-usage==1.1.0
 jupyter-server==2.8.0
-jupyter-collaboration
+#jupyter-collaboration
 jupyter_contrib_nbextensions
