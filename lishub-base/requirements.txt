@@ -9,57 +9,22 @@
 jupyterhub==4.1.5
 
 # Choose some version, maybe from PyPI, that matches the JupyterHub version.
-nbgitpuller==1.2.1
+nbgitpuller==1.2.2
 
-ipywidgets==8.1.5
-scipy==1.14.0
-matplotlib==3.9.0
-pandas==2.2.2
-meson==1.6.0
-ninja==1.11.1.2
-statsmodels==0.14.2
-scikit-image==0.24.0
-scikit-learn==1.5.2
-jupytext==1.16.4
-okpy
-folium
-seaborn
-openpyxl
-pyreadstat
-spacy==3.8.2
-nltk
-sympy
-nibabel
-nipraxis
-pytest
-gensim==4.3.2
-numba==0.60.0
-notebook<7
-nbclassic
-otter-grader==5.7.1
-pygame
-nbwc
-lxml
-SQLAlchemy
-beautifulsoup4
-plotly
-geopandas==1.0.1
-wget
-nbconvert==7.9.2
-jsonschema==4.17.3
-jsonschema-specifications==2023.7.1
-gh-scoped-creds
-plotnine
-# For ds-100 textbook
-myst_nb
-kaleido
+# Data science
+pandas==2.3.3
+numpy==2.3.5
+scipy==1.16.3
+seaborn==0.13.2
+matplotlib==3.10.7
+scikit-learn==1.7.2
+statsmodels==0.14.5
+plotnine==0.15.1
+sympy==1.14.0
 
-# To silence Pandas warning for Pandas > 2.1ish.
-pyarrow
-
-jupyter-tree-download==1.0.1
-git+https://github.com/pxr687/jupyprint.git
-jupyter-resource-usage==1.1.0
-jupyter-server==2.8.0
-#jupyter-collaboration
-jupyter_contrib_nbextensions
+# NLP
+spacy==3.8.11
+nltk==3.9.2
+gensim==4.4.0
+pingouin==0.5.5
+mahotas==1.4.18
