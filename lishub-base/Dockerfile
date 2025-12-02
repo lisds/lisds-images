@@ -55,7 +55,7 @@ RUN curl -L https://github.com/quarto-dev/quarto-cli/releases/download/v1.3.450/
 # Set nbclassic no banner.
 COPY jupyterhub_config.py /etc/jupyterhub/
 
-RUN useradd test && passwd test
+RUN useradd test && echo "Password" | passwd test --stdin
 
 USER $NB_USER
 
