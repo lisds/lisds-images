@@ -21,6 +21,7 @@ scikit-learn==1.7.2
 statsmodels==0.14.5
 plotnine==0.15.1
 sympy==1.14.0
+plotly==6.5.0
 
 # NLP
 spacy==3.8.11
@@ -28,3 +29,6 @@ nltk==3.9.2
 gensim==4.4.0
 pingouin==0.5.5
 mahotas==1.4.18
+
+# Widgets
+ipywidgets==8.1.8
