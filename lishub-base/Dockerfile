@@ -73,6 +73,8 @@ RUN if [[ -n "$PIP_OVERRIDES" ]]; then \
     fi
 
 # R Packages
+RUN R -e "dir.create(Sys.getenv("R_LIBS_USER"), recursive = TRUE)"
+RUN R -e ".libPaths(Sys.getenv("R_LIBS_USER")"
 RUN R -e "install.packages(c('repr', 'IRdisplay', 'IRkernel'), type='source')"
 RUN R -e "IRkernel::installspec()"
 
