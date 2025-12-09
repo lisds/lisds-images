@@ -72,6 +72,10 @@ RUN if [[ -n "$PIP_OVERRIDES" ]]; then \
         pip install --no-cache-dir $PIP_OVERRIDES; \
     fi
 
+# R Packages
+RUN Rscript -e "install.packages(c('repr', 'IRdisplay', 'IRkernel'), type='source')"
+RUN Rscript -e "IRkernel::installspec()"
+
 # Uncomment the line below to make nbgitpuller default to start up in JupyterLab
 ENV NBGITPULLER_APP=lab
 
